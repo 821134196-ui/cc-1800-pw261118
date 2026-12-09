@@ -1,0 +1,32 @@
+{
+ "run_id": "run-normal-20261209T044839-1516",
+ "mode": "normal",
+ "argv": [
+  "lab-02.elf"
+ ],
+ "elf_path": "/workspace/.task-inputs/lab-02.elf",
+ "elf_sha256": "936c50985d966d569d23dbdfb227e21c424f0d13b9bfb0c51d4ae89056240b0a",
+ "observer": "observe.py 1.0 (gdb 13.1)",
+ "started_wall_ns": 1796791719607791045,
+ "ended_wall_ns": 1796791719670785772,
+ "frame_count": 6,
+ "chain_head": "7ebc5f9569d45bcc9283804647b531d07db30f18b1fc0fc390e2c307bf01fc29",
+ "segments": [
+  "seg-00000.jsonl"
+ ],
+ "inferiors": {
+  "2": 1538
+ },
+ "exits": [
+  {
+   "inferior": 2,
+   "pid": 1538,
+   "exit_code": 0
+  },
+  {
+   "inferior": 1,
+   "pid": 1535,
+   "exit_code": 0
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "run_id": "run-normal-20261209T044839-1516",
+ "verdict": "COMPLETE",
+ "scene": {
+  "A": 671,
+  "B": 940
+ },
+ "stats": {
+  "frames_in": 6,
+  "own": 6,
+  "confirmed": 6,
+  "unconfirmable": 0,
+  "unexplainable": 0,
+  "foreign": 0
+ },
+ "chain_gaps": [],
+ "chain_notes": [],
+ "integrity": {
+  "capture_manifest": true,
+  "capture_run_id_match": true,
+  "capture_frame_count": 6,
+  "evidence_frames": 6,
+  "chain_head": "verified"
+ },
+ "delivery": {
+  "status": "ok",
+  "reasons": []
+ },
+ "unconfirmable": [],
+ "unexplainable": [],
+ "foreign_rejected": [],
+ "prior_confirmations_kept": 0,
+ "delta_new_conf_nos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "renumbered_or_resent": [],
+ "budget": {
+  "archive_plus_pending_bytes": 5327,
+  "limit_bytes": 49152,
+  "ok": true
+ }
+}

@@ -1,0 +1,5 @@
+{
+ "new_confirmations": [],
+ "resent_confirmed_frames": [],
+ "note": "已确认帧保留原确认号且不重发;delta 仅含新确认帧"
+}

@@ -1,0 +1,11 @@
+{
+ "run_id": "run-early-20261209T044840-1591",
+ "segments": [
+  "seg-00000.jsonl"
+ ],
+ "sealed": [
+  "seg-00000.jsonl"
+ ],
+ "pending": null,
+ "run_sealed": true
+}

@@ -1,0 +1,4 @@
+normal exit=0 stdout=trial ended
+edge exit=0 stdout=trial ended
+early exit=0 stdout=trial ended
+bogus exit=2 (非0,参数错误)

@@ -1,0 +1,137 @@
+{
+ "run_id": "run-early-20261209T044840-1591",
+ "verdict": "INCOMPLETE",
+ "scene": {
+  "A": 921,
+  "B": 954
+ },
+ "confirmed": [
+  {
+   "conf_no": 1,
+   "frame_id": "8f806feda6e6b271",
+   "fh": "8f806feda6e6b271751bee73a655c6e4404e5228379637e8c8adceb1082bc63a",
+   "slot": "st1.e0.p0",
+   "station": 1,
+   "run_epoch": 0,
+   "phase": 0,
+   "action": "READ",
+   "action_code": 1,
+   "sample": 921,
+   "seq": 0,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 2,
+   "frame_id": "b9a32bc6f3e521f2",
+   "fh": "b9a32bc6f3e521f2129c54e5acb582cf33e8092ad0c5688d50c1e2978aefe260",
+   "slot": "st2.e0.p0",
+   "station": 2,
+   "run_epoch": 0,
+   "phase": 0,
+   "action": "READ",
+   "action_code": 1,
+   "sample": 954,
+   "seq": 1,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 3,
+   "frame_id": "5f2beb523154ea53",
+   "fh": "5f2beb523154ea5312f5c94442c01dc96c443a58fa73363db2eae7f66b210d73",
+   "slot": "st2.e0.p1",
+   "station": 2,
+   "run_epoch": 0,
+   "phase": 1,
+   "action": "CONFIRM",
+   "action_code": 2,
+   "sample": 921,
+   "seq": 2,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 4,
+   "frame_id": "75931d220d6a04e0",
+   "fh": "75931d220d6a04e0629d4e1f375fb289261358316e4a1757b7d9847c4bea064a",
+   "slot": "st1.e0.p1",
+   "station": 1,
+   "run_epoch": 0,
+   "phase": 1,
+   "action": "CONFIRM",
+   "action_code": 2,
+   "sample": 954,
+   "seq": 3,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 5,
+   "frame_id": "c0272b561084722e",
+   "fh": "c0272b561084722eb24c81a30c7f0951764d606204defc56352298313daea1ee",
+   "slot": "st1.e1.p2",
+   "station": 1,
+   "run_epoch": 1,
+   "phase": 2,
+   "action": "RECONNECT",
+   "action_code": 3,
+   "sample": 0,
+   "seq": 4,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 6,
+   "frame_id": "0c227712765a3051",
+   "fh": "0c227712765a3051b333118f804344f500f3f386cb98f2416fa7a5078bf5cbdf",
+   "slot": "st1.e1.p3",
+   "station": 1,
+   "run_epoch": 1,
+   "phase": 3,
+   "action": "READ",
+   "action_code": 1,
+   "sample": 954,
+   "seq": 5,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 7,
+   "frame_id": "10c069e3c53ad08b",
+   "fh": "10c069e3c53ad08b7253be0e21a7a54203c18e98c94511ac19a3066fd24c4684",
+   "slot": "st1.e1.p5",
+   "station": 1,
+   "run_epoch": 1,
+   "phase": 5,
+   "action": "END",
+   "action_code": 9,
+   "sample": 0,
+   "seq": 6,
+   "src": "run-dir"
+  }
+ ],
+ "unconfirmable": [
+  {
+   "slot": "st2.term",
+   "reason": "missing: 提前结束——既无 END(e0.p5) 也无 RECONNECT(e1.p2) 终止帧"
+  }
+ ],
+ "unexplainable": [],
+ "foreign_rejected": [],
+ "duplicates_ignored": 0,
+ "chain_gaps": [],
+ "integrity": {
+  "capture_manifest": true,
+  "capture_run_id_match": true,
+  "capture_frame_count": 7,
+  "evidence_frames": 7,
+  "chain_head": "verified"
+ },
+ "delivery": {
+  "status": "withheld",
+  "reasons": [
+   "verdict=INCOMPLETE"
+  ]
+ },
+ "list_sha256": "75489da9ec2d2f4d672253840fc48694dd6b1fbfdaf70aa535e388db8347d92b",
+ "budget": {
+  "archive_plus_pending_bytes": 6142,
+  "limit_bytes": 49152,
+  "ok": true
+ }
+}

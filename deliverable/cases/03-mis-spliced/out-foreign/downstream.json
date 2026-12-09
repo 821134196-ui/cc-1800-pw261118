@@ -1,0 +1,150 @@
+{
+ "run_id": "run-edge-20261209T044839-1541",
+ "verdict": "INCOMPLETE",
+ "scene": {
+  "A": 396,
+  "B": 541
+ },
+ "confirmed": [
+  {
+   "conf_no": 1,
+   "frame_id": "8b0a6be531d19a6f",
+   "fh": "8b0a6be531d19a6f22ab3ee056d815ada3a13eb1d49824088877475bf206b172",
+   "slot": "st1.e0.p0",
+   "station": 1,
+   "run_epoch": 0,
+   "phase": 0,
+   "action": "READ",
+   "action_code": 1,
+   "sample": 396,
+   "seq": 0,
+   "src": "main.jsonl"
+  },
+  {
+   "conf_no": 2,
+   "frame_id": "9723c8b47040a47b",
+   "fh": "9723c8b47040a47bcfeae9280329438297dde0a14947a54a10f351e869ab190c",
+   "slot": "st2.e0.p0",
+   "station": 2,
+   "run_epoch": 0,
+   "phase": 0,
+   "action": "READ",
+   "action_code": 1,
+   "sample": 541,
+   "seq": 1,
+   "src": "main.jsonl"
+  },
+  {
+   "conf_no": 3,
+   "frame_id": "f13c1754dcd5954d",
+   "fh": "f13c1754dcd5954dc02252ace5745e3439d747ed0e085c8f0ff3e30243c8dfc8",
+   "slot": "st2.e0.p1",
+   "station": 2,
+   "run_epoch": 0,
+   "phase": 1,
+   "action": "CONFIRM",
+   "action_code": 2,
+   "sample": 396,
+   "seq": 2,
+   "src": "main.jsonl"
+  }
+ ],
+ "unconfirmable": [
+  {
+   "slot": "st1.e0.p1",
+   "reason": "missing: 本运行证据中无此帧"
+  },
+  {
+   "slot": "st1.e1.p2",
+   "frame_id": "f9f347225a0646c6",
+   "fh": "f9f347225a0646c6a954c2e154702a4dbb63e49f8304140f27d94d3383b140f5",
+   "reason": "blocked: 前序槽位 st1.e0.p1 未确认(缺段)"
+  },
+  {
+   "slot": "st1.e1.p3",
+   "frame_id": "74efa3324886f3a6",
+   "fh": "74efa3324886f3a6ef114dc8a76aa4a0245be6afa420090135b444276b8782eb",
+   "reason": "blocked: 前序槽位 st1.e0.p1 未确认(缺段)"
+  },
+  {
+   "slot": "st1.e1.p5",
+   "frame_id": "3adacd57e28727ad",
+   "fh": "3adacd57e28727adf4dfc424004b068bc8b6be5083036996cbf5cfc4f0786364",
+   "reason": "blocked: 前序槽位 st1.e0.p1 未确认(缺段)"
+  },
+  {
+   "slot": "st2.e1.p2",
+   "reason": "missing: 本运行证据中无此帧"
+  },
+  {
+   "slot": "st2.e1.p3",
+   "reason": "missing: 本运行证据中无此帧"
+  },
+  {
+   "slot": "st2.e1.p5",
+   "frame_id": "0b5e25af36ff0e81",
+   "fh": "0b5e25af36ff0e81c6df307777596ef664db2428d9efa6243224ec508d4fdf28",
+   "reason": "blocked: 前序槽位 st2.e1.p2 未确认(缺段)"
+  }
+ ],
+ "unexplainable": [],
+ "foreign_rejected": [
+  {
+   "frame_id": "b516db76392acbe1",
+   "fh": "b516db76392acbe1a6f58606b3b5ba21e4bf669dcbca1fbdc4e41b28f8801889",
+   "run_id": "run-edge-20261209T044839-1566",
+   "seq": 3,
+   "src": "foreign-run.jsonl",
+   "reason": "foreign-run: 属于另一运行,即使帧号相同也不得填入"
+  },
+  {
+   "frame_id": "2049361e44b81d8e",
+   "fh": "2049361e44b81d8e7cde254d4ed3e8a4f9f7e445bae2b23be15b3334215f7981",
+   "run_id": "run-edge-20261209T044839-1566",
+   "seq": 4,
+   "src": "foreign-run.jsonl",
+   "reason": "foreign-run: 属于另一运行,即使帧号相同也不得填入"
+  },
+  {
+   "frame_id": "f86f6caba1e26c4b",
+   "fh": "f86f6caba1e26c4bdd3c7dd7afd874716bcf997db2b987a7e7d0e1796cb341a5",
+   "run_id": "run-edge-20261209T044839-1566",
+   "seq": 5,
+   "src": "foreign-run.jsonl",
+   "reason": "foreign-run: 属于另一运行,即使帧号相同也不得填入"
+  }
+ ],
+ "duplicates_ignored": 0,
+ "chain_gaps": [
+  {
+   "after_seq": 2,
+   "before_seq": 6,
+   "missing_seqs": [
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "integrity": {
+  "capture_manifest": true,
+  "capture_run_id_match": true,
+  "capture_frame_count": 10,
+  "evidence_frames": 7,
+  "chain_head": "open: 缺段未闭合,末端链值待核对"
+ },
+ "delivery": {
+  "status": "withheld",
+  "reasons": [
+   "verdict=INCOMPLETE",
+   "chain_head=open: 缺段未闭合,末端链值待核对",
+   "foreign=3"
+  ]
+ },
+ "list_sha256": "29b4ed64750fa2488616dfc10da8cce42d3395c27adbf6297c585f973aeee5f2",
+ "budget": {
+  "archive_plus_pending_bytes": 7725,
+  "limit_bytes": 49152,
+  "ok": true
+ }
+}

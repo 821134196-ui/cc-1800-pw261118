@@ -1,0 +1,17 @@
+{
+ "run_id": "run-edge-20261209T044843-1661",
+ "segments": [
+  "seg-00000.jsonl",
+  "seg-00001.jsonl",
+  "seg-00002.jsonl",
+  "seg-00003.jsonl"
+ ],
+ "sealed": [
+  "seg-00000.jsonl",
+  "seg-00001.jsonl",
+  "seg-00002.jsonl",
+  "seg-00003.jsonl"
+ ],
+ "pending": null,
+ "run_sealed": true
+}

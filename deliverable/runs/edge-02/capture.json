@@ -1,0 +1,33 @@
+{
+ "run_id": "run-edge-20261209T044839-1566",
+ "mode": "edge",
+ "argv": [
+  "lab-02.elf",
+  "edge"
+ ],
+ "elf_path": "/workspace/.task-inputs/lab-02.elf",
+ "elf_sha256": "936c50985d966d569d23dbdfb227e21c424f0d13b9bfb0c51d4ae89056240b0a",
+ "observer": "observe.py 1.0 (gdb 13.1)",
+ "started_wall_ns": 1796791720030086450,
+ "ended_wall_ns": 1796791720115815382,
+ "frame_count": 10,
+ "chain_head": "a3da9d87e135cae00536f28928f3a8d6d085c22ed70ba9c4be069ba2705c6971",
+ "segments": [
+  "seg-00000.jsonl"
+ ],
+ "inferiors": {
+  "2": 1588
+ },
+ "exits": [
+  {
+   "inferior": 2,
+   "pid": 1588,
+   "exit_code": 0
+  },
+  {
+   "inferior": 1,
+   "pid": 1585,
+   "exit_code": 0
+  }
+ ]
+}

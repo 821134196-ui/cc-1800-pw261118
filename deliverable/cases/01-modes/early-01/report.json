@@ -1,0 +1,55 @@
+{
+ "run_id": "run-early-20261209T044840-1591",
+ "verdict": "INCOMPLETE",
+ "scene": {
+  "A": 921,
+  "B": 954
+ },
+ "stats": {
+  "frames_in": 7,
+  "own": 7,
+  "confirmed": 7,
+  "unconfirmable": 1,
+  "unexplainable": 0,
+  "foreign": 0
+ },
+ "chain_gaps": [],
+ "chain_notes": [],
+ "integrity": {
+  "capture_manifest": true,
+  "capture_run_id_match": true,
+  "capture_frame_count": 7,
+  "evidence_frames": 7,
+  "chain_head": "verified"
+ },
+ "delivery": {
+  "status": "withheld",
+  "reasons": [
+   "verdict=INCOMPLETE"
+  ]
+ },
+ "unconfirmable": [
+  {
+   "slot": "st2.term",
+   "reason": "missing: 提前结束——既无 END(e0.p5) 也无 RECONNECT(e1.p2) 终止帧"
+  }
+ ],
+ "unexplainable": [],
+ "foreign_rejected": [],
+ "prior_confirmations_kept": 0,
+ "delta_new_conf_nos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "renumbered_or_resent": [],
+ "budget": {
+  "archive_plus_pending_bytes": 6142,
+  "limit_bytes": 49152,
+  "ok": true
+ }
+}

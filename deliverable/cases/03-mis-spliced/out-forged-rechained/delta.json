@@ -1,0 +1,20 @@
+{
+ "new_confirmations": [
+  {
+   "conf_no": 4,
+   "frame_id": "754cf07787ad1521",
+   "fh": "754cf07787ad152125d8debb4a1124e73f6e2324c3ec8e0e2a874d1d975dfcd4",
+   "slot": "st2.e1.p2",
+   "station": 2,
+   "run_epoch": 1,
+   "phase": 2,
+   "action": "RECONNECT",
+   "action_code": 3,
+   "sample": 0,
+   "seq": 3,
+   "src": "forged-rechained.jsonl"
+  }
+ ],
+ "resent_confirmed_frames": [],
+ "note": "已确认帧保留原确认号且不重发;delta 仅含新确认帧"
+}

@@ -1,0 +1,116 @@
+{
+ "run_id": "run-normal-20261209T044839-1516",
+ "verdict": "COMPLETE",
+ "scene": {
+  "A": 671,
+  "B": 940
+ },
+ "confirmed": [
+  {
+   "conf_no": 1,
+   "frame_id": "e9ac8af80fa5479a",
+   "fh": "e9ac8af80fa5479a0e4a048344474025f2c57e2e37c9214a909b2e5b7b3c6298",
+   "slot": "st1.e0.p0",
+   "station": 1,
+   "run_epoch": 0,
+   "phase": 0,
+   "action": "READ",
+   "action_code": 1,
+   "sample": 671,
+   "seq": 0,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 2,
+   "frame_id": "2cdc35f6a83538c9",
+   "fh": "2cdc35f6a83538c9452a119db50b01d2a6417aef5f20f65c51c7fe400e51d077",
+   "slot": "st2.e0.p0",
+   "station": 2,
+   "run_epoch": 0,
+   "phase": 0,
+   "action": "READ",
+   "action_code": 1,
+   "sample": 940,
+   "seq": 1,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 3,
+   "frame_id": "2ed32a326e1f322d",
+   "fh": "2ed32a326e1f322db2c96f4fb89807dbfb6ff244345128bfda276c89d391db16",
+   "slot": "st2.e0.p1",
+   "station": 2,
+   "run_epoch": 0,
+   "phase": 1,
+   "action": "CONFIRM",
+   "action_code": 2,
+   "sample": 671,
+   "seq": 2,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 4,
+   "frame_id": "5488167597857412",
+   "fh": "54881675978574120b89cfe70947bfbf8d971b9aec72f5c64b14dd3d6d66488f",
+   "slot": "st1.e0.p1",
+   "station": 1,
+   "run_epoch": 0,
+   "phase": 1,
+   "action": "CONFIRM",
+   "action_code": 2,
+   "sample": 940,
+   "seq": 3,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 5,
+   "frame_id": "9bb8c2720356d68b",
+   "fh": "9bb8c2720356d68bd8c77fb222eb6c25f3638129fc3105c7c8de676b7832b6c2",
+   "slot": "st2.e0.p5",
+   "station": 2,
+   "run_epoch": 0,
+   "phase": 5,
+   "action": "END",
+   "action_code": 9,
+   "sample": 0,
+   "seq": 4,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 6,
+   "frame_id": "7ebc5f9569d45bcc",
+   "fh": "7ebc5f9569d45bcc9283804647b531d07db30f18b1fc0fc390e2c307bf01fc29",
+   "slot": "st1.e0.p5",
+   "station": 1,
+   "run_epoch": 0,
+   "phase": 5,
+   "action": "END",
+   "action_code": 9,
+   "sample": 0,
+   "seq": 5,
+   "src": "run-dir"
+  }
+ ],
+ "unconfirmable": [],
+ "unexplainable": [],
+ "foreign_rejected": [],
+ "duplicates_ignored": 0,
+ "chain_gaps": [],
+ "integrity": {
+  "capture_manifest": true,
+  "capture_run_id_match": true,
+  "capture_frame_count": 6,
+  "evidence_frames": 6,
+  "chain_head": "verified"
+ },
+ "delivery": {
+  "status": "ok",
+  "reasons": []
+ },
+ "list_sha256": "44a140a9a373019d9a70fd9868fef1264fcae5cd266fab9c780f67b0dc0e2c6d",
+ "budget": {
+  "archive_plus_pending_bytes": 5327,
+  "limit_bytes": 49152,
+  "ok": true
+ }
+}

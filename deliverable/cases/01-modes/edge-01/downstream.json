@@ -1,0 +1,172 @@
+{
+ "run_id": "run-edge-20261209T044839-1541",
+ "verdict": "COMPLETE",
+ "scene": {
+  "A": 396,
+  "B": 541
+ },
+ "confirmed": [
+  {
+   "conf_no": 1,
+   "frame_id": "8b0a6be531d19a6f",
+   "fh": "8b0a6be531d19a6f22ab3ee056d815ada3a13eb1d49824088877475bf206b172",
+   "slot": "st1.e0.p0",
+   "station": 1,
+   "run_epoch": 0,
+   "phase": 0,
+   "action": "READ",
+   "action_code": 1,
+   "sample": 396,
+   "seq": 0,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 2,
+   "frame_id": "9723c8b47040a47b",
+   "fh": "9723c8b47040a47bcfeae9280329438297dde0a14947a54a10f351e869ab190c",
+   "slot": "st2.e0.p0",
+   "station": 2,
+   "run_epoch": 0,
+   "phase": 0,
+   "action": "READ",
+   "action_code": 1,
+   "sample": 541,
+   "seq": 1,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 3,
+   "frame_id": "f13c1754dcd5954d",
+   "fh": "f13c1754dcd5954dc02252ace5745e3439d747ed0e085c8f0ff3e30243c8dfc8",
+   "slot": "st2.e0.p1",
+   "station": 2,
+   "run_epoch": 0,
+   "phase": 1,
+   "action": "CONFIRM",
+   "action_code": 2,
+   "sample": 396,
+   "seq": 2,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 4,
+   "frame_id": "a8f69836519e7e06",
+   "fh": "a8f69836519e7e065c9db302268092bffd09bec3dd9024dbd5c09c49dfb8fcd5",
+   "slot": "st1.e0.p1",
+   "station": 1,
+   "run_epoch": 0,
+   "phase": 1,
+   "action": "CONFIRM",
+   "action_code": 2,
+   "sample": 541,
+   "seq": 3,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 5,
+   "frame_id": "bde9efd75a414e84",
+   "fh": "bde9efd75a414e8442d4cae1b1c96365b298750a507047f6032a072ec87209cb",
+   "slot": "st2.e1.p2",
+   "station": 2,
+   "run_epoch": 1,
+   "phase": 2,
+   "action": "RECONNECT",
+   "action_code": 3,
+   "sample": 0,
+   "seq": 4,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 6,
+   "frame_id": "db08e89a2b1a9b04",
+   "fh": "db08e89a2b1a9b042ee8cbc31efcd2a374c4976645e283e84331825a50dc44d2",
+   "slot": "st2.e1.p3",
+   "station": 2,
+   "run_epoch": 1,
+   "phase": 3,
+   "action": "READ",
+   "action_code": 1,
+   "sample": 396,
+   "seq": 5,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 7,
+   "frame_id": "f9f347225a0646c6",
+   "fh": "f9f347225a0646c6a954c2e154702a4dbb63e49f8304140f27d94d3383b140f5",
+   "slot": "st1.e1.p2",
+   "station": 1,
+   "run_epoch": 1,
+   "phase": 2,
+   "action": "RECONNECT",
+   "action_code": 3,
+   "sample": 0,
+   "seq": 6,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 8,
+   "frame_id": "0b5e25af36ff0e81",
+   "fh": "0b5e25af36ff0e81c6df307777596ef664db2428d9efa6243224ec508d4fdf28",
+   "slot": "st2.e1.p5",
+   "station": 2,
+   "run_epoch": 1,
+   "phase": 5,
+   "action": "END",
+   "action_code": 9,
+   "sample": 0,
+   "seq": 7,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 9,
+   "frame_id": "74efa3324886f3a6",
+   "fh": "74efa3324886f3a6ef114dc8a76aa4a0245be6afa420090135b444276b8782eb",
+   "slot": "st1.e1.p3",
+   "station": 1,
+   "run_epoch": 1,
+   "phase": 3,
+   "action": "READ",
+   "action_code": 1,
+   "sample": 541,
+   "seq": 8,
+   "src": "run-dir"
+  },
+  {
+   "conf_no": 10,
+   "frame_id": "3adacd57e28727ad",
+   "fh": "3adacd57e28727adf4dfc424004b068bc8b6be5083036996cbf5cfc4f0786364",
+   "slot": "st1.e1.p5",
+   "station": 1,
+   "run_epoch": 1,
+   "phase": 5,
+   "action": "END",
+   "action_code": 9,
+   "sample": 0,
+   "seq": 9,
+   "src": "run-dir"
+  }
+ ],
+ "unconfirmable": [],
+ "unexplainable": [],
+ "foreign_rejected": [],
+ "duplicates_ignored": 0,
+ "chain_gaps": [],
+ "integrity": {
+  "capture_manifest": true,
+  "capture_run_id_match": true,
+  "capture_frame_count": 10,
+  "evidence_frames": 10,
+  "chain_head": "verified"
+ },
+ "delivery": {
+  "status": "ok",
+  "reasons": []
+ },
+ "list_sha256": "1e196027ddc5826f4959626e6de5c8bdee07ff37b45528ac70a5f06d6a2e7067",
+ "budget": {
+  "archive_plus_pending_bytes": 7901,
+  "limit_bytes": 49152,
+  "ok": true
+ }
+}

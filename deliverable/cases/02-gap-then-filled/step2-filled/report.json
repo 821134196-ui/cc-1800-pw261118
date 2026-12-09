@@ -1,0 +1,48 @@
+{
+ "run_id": "run-edge-20261209T044839-1541",
+ "verdict": "COMPLETE",
+ "scene": {
+  "A": 396,
+  "B": 541
+ },
+ "stats": {
+  "frames_in": 13,
+  "own": 13,
+  "confirmed": 10,
+  "unconfirmable": 0,
+  "unexplainable": 0,
+  "foreign": 0
+ },
+ "chain_gaps": [],
+ "chain_notes": [],
+ "integrity": {
+  "capture_manifest": true,
+  "capture_run_id_match": true,
+  "capture_frame_count": 10,
+  "evidence_frames": 13,
+  "chain_head": "verified"
+ },
+ "delivery": {
+  "status": "ok",
+  "reasons": []
+ },
+ "unconfirmable": [],
+ "unexplainable": [],
+ "foreign_rejected": [],
+ "prior_confirmations_kept": 3,
+ "delta_new_conf_nos": [
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "renumbered_or_resent": [],
+ "budget": {
+  "archive_plus_pending_bytes": 8731,
+  "limit_bytes": 49152,
+  "ok": true
+ }
+}

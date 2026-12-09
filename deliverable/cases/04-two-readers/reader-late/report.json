@@ -1,0 +1,16 @@
+{
+ "run_id": "run-edge-20261209T044843-1661",
+ "verdict": "COMPLETE",
+ "stats": {
+  "frames_in": 10,
+  "own": 10,
+  "confirmed": 10,
+  "unconfirmable": 0,
+  "unexplainable": 0,
+  "foreign": 0
+ },
+ "chain_gaps": [],
+ "sealed": true,
+ "max_archive_plus_pending_bytes": 3103,
+ "budget_limit_bytes": 49152
+}
